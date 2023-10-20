@@ -19,7 +19,9 @@ Goede uitomsten:
 - De zichtbare tekstlabels komen overeen met de toegankelijke naam. Dat zorgt ervoor dat de screenreader niet verkeerd lezen.
 
 Problemen: 
-
+- Links hebben geen herkenbare naam voor screenreaders. Door display none of area-hidden=true te gebruiken kan je ervoor zorger dat de links zichtbaar is voor screenreaders. 
+- List item hebben geen parent elementen zoals ol,ul, en menu. Voor het gebruik van screen readers is dit wel nodig. Ik zou deze parent elementen toevoegen.
+- De heading elementen staan niet in goede volgorde. Ik zou ze op juiste volgorde zetten voor betere semantiek. Dat zorgt weer voor meer toegankelijkheid omdat de site er dan meer overzichtelijk uitziet.
 
 
 
