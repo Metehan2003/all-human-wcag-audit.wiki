@@ -18,6 +18,7 @@ Goede uitomsten:
 - HTML document heeft een lang attribut. Dan weet de screen reader in welke taal de site is ingesteld.
 - De zichtbare tekstlabels komen overeen met de toegankelijke naam. Dat zorgt ervoor dat de screenreader niet verkeerd lezen.
 
+Problemen: 
 
 
 
