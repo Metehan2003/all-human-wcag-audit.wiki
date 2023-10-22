@@ -9,7 +9,7 @@ Keyboard navigatie test.
 - De Tab selecteerd alles wat interactief is. Alle links dus.
 
 Screenreader test.
-- Ik heb de screenreader extention van google chrome gebruikt en de screenreader kan alles lezen bij de homopage.
+- Ik heb de screenreader extention van google chrome gebruikt en de screenreader kan alles lezen bij de homepage.
 - Bij de plaatjes werkt de screenreader ook goed omdat er alt elementen zijn bij de images.
 - De buttons in de navigatie werken ook je kan meerdere keuzes in de navigatie kiezen.
 
