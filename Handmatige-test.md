@@ -19,7 +19,7 @@ Interactieve elementen test.
 - Er is duidelijk onderscheid gemaakt tussen links en normale tekst door pijltjes te gebruiken naast de tekst.
 - De muis laat zien dat je op de links en buttons kunt klikken door te veranderen van pijltje naar een hand die een vinger wijst.
 
-Heading en landmarks test
+Headings en landmarks test
 - Bij de headings en landmarks test heb ik gekeken naar bepaalde elementen die zijn gebruikt in de code dat handig is voor de screenreader.
 - Het gaat daarbij om nav, headings 1 tot 6, en main. 
 - Er zijn geen headings gebruikt bij de site. Er zit wel een main in. Ik heb geen nav gezien in de code.
