@@ -4,7 +4,7 @@ Keyboard navigatie test.
 -De site geeft een skiplink aan als je op Tab drukt.
 -Als je op Tab drukt is de focusring zichtbaar.
 - Als je naar het menu gaat en het scherm kleiner maakt dan is het nog steeds zichtbaar wat de tab heeft geselecteerd. Dat komt omdat de site responsive is.
-- De Tab selecteerd alles wat interactief is alle links dus.
+- De Tab selecteerd alles wat interactief is. Alle links dus.
 
 Screenreader test.
 - Ik heb de screenreader extention van google chrome gebruikt en de screenreader kan alles lezen bij de homopage.
