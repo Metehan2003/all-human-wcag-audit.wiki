@@ -10,7 +10,7 @@ Keyboard navigatie test.
 
 Screenreader test.
 - Ik heb de screenreader extention van google chrome gebruikt en de screenreader kan alles lezen bij de homepage.
-- Bij de plaatjes werkt de screenreader ook goed omdat er alt elementen zijn bij de images.
+- Bij de plaatjes werkt de screenreader ook goed omdat er Alt elementen zijn bij de images.
 - De buttons in de navigatie werken ook. Je kan meerdere keuzes in de navigatie kiezen.
 
 Interactieve elementen test.
