@@ -1,4 +1,4 @@
-Lighthouse test van de site van nissan.nl: 
+Lighthouse test van de site van Nissan: 
 
 ![Schermafbeelding 2023-10-16 195412](https://github.com/Metehan2003/all-human-wcag-audit/assets/144008559/5bcc41ad-fa77-4352-a25d-a11ed3f1e8d9)
 
